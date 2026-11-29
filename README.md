@@ -4,6 +4,7 @@
 
 <h1 align="center">PSD Suppressor</h1>
 <p align="center"><b>Lighter PSD files. Same design.</b><br>ملفات PSD أخف، بنفس الجودة</p>
+<p align="center"><b>1.87 GB → 51.5 MB</b> · 97% smaller · أصغر بـ 97%</p>
 
 <p align="center">
   <a href="https://github.com/iahmedmansour/psd-suppressor/releases/latest"><b>Download</b></a> ·
@@ -17,10 +18,10 @@
 ## What it is · إيه هي
 
 A Photoshop plugin for designers. It cleans a PSD from the inside so the file gets much smaller, without changing how the design looks and without touching your text.
-Real test: a social media file with two artboards went from **159 MB to 15 MB**, and it looks exactly the same.
+Real test: a design file went from **1.87 GB to 51.5 MB**. That's **97% smaller**, and it looks exactly the same.
 
 بلجن لفوتوشوب للمصممين. بتنضّف ملف الـ PSD من جوه فيصغر جدًا، من غير ما يتغيّر شكل التصميم ولا تتلمس التيكست.
-تجربة حقيقية: ملف سوشيال ميديا فيه أرت بوردين نزل من **159 ميجا لـ 15 ميجا**، وشكله زي ما هو بالظبط.
+تجربة حقيقية: ملف تصميم نزل من **1.87 جيجا لـ 51.5 ميجا**، يعني **أصغر بـ 97%**، وشكله زي ما هو بالظبط.
 
 ---
 
