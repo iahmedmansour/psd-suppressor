@@ -38,8 +38,8 @@ Real test: a design file went from **1.87 GB to 51.5 MB**. That's **97% smaller*
 | **Locks and masks** | Removes locks so nothing blocks the cleanup, and applies pixel-layer masks. | **القفل والماسكات:** فك القفل وتطبيق الماسك. |
 | **Clipping masks** | Clipped layers and the layer they clip to are always protected. | **الكليبينج ماسك:** اللايرز المقصوصة واللاير اللي مقصوصة فيه محمية دايمًا. |
 
-**One Run button:** cleans the open file right away. Nothing is saved for you, so save when you're happy with the result.
-**زرار تشغيل واحد:** بينضّف الملف المفتوح على طول، ومش بيحفظ حاجة لوحده، فاحفظ إنت لما النتيجة تعجبك.
+**Run or Run & Save:** *Run* cleans the open file right away. *Run & Save* cleans it, then saves a copy named `_optimized.psd`. Your file never changes look: if a step would change the design, the plugin undoes it.
+**تشغيل أو تشغيل وحفظ:** *تشغيل* بينضّف الملف المفتوح على طول، و*تشغيل وحفظ* بينضّفه ويحفظ نسخة باسم `_optimized.psd`. وشكل التصميم مبيتغيّرش: لو أي خطوة هتغيّره، البلجن بترجّعها.
 
 **Deep Clean by default, Safe clean when you need it:** turn on *Safe clean* in *Clean mode* and the design and its exports stay exactly the same. Every option can be turned on or off on its own.
 **تنضيف عميق افتراضيًا، وتنضيف آمن وقت ما تحتاجه:** شغّل *Safe clean* من قسم *Clean mode* والشكل والإكسبورت يفضلوا زي ما هم بالظبط. وكل أوبشن تقدر تشغّله أو تقفله لوحده.
