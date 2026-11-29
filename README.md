@@ -36,13 +36,13 @@ Real test: a design file went from **1.87 GB to 51.5 MB**. That's **97% smaller*
 | **Trim outside** | Erases the parts of big images that stick out past the canvas or artboard. | **قص اللي برا:** الصور الطالعة برا الكانفس أو الأرت بورد. |
 | **Smart Objects** | Converts Smart Objects to normal layers. Skips the ones with text inside, vectors (ai, pdf, svg) and linked files if you want. | **الـ Smart Objects:** بيحوّلها للايرز عادية، ويسيب اللي فيها تيكست والفيكتور والمرتبطة لو حبيت. |
 | **Locks and masks** | Removes locks so nothing blocks the cleanup, and applies pixel-layer masks. | **القفل والماسكات:** فك القفل وتطبيق الماسك. |
-| **Optimized copy** | Saves `_optimized.psd`. Your original file is never overwritten. | **نسخة مضغوطة:** بيحفظ `_optimized.psd` والأصل مبيتكتبش فوقه. |
+| **Clipping masks** | Clipped layers and the layer they clip to are always protected. | **الكليبينج ماسك:** اللايرز المقصوصة واللاير اللي مقصوصة فيه محمية دايمًا. |
 
-**Two presets:** *Safe* (the design and its exports stay exactly the same) and *Deep Clean* (removes everything it can, text stays protected). Every option can be turned on or off on its own.
-**إعدادين جاهزين:** *آمن* (الشكل والإكسبورت زي ما هم بالظبط) و *تنضيف عميق* (بيمسح كل اللي يقدر عليه والتيكست محمي). وكل أوبشن تقدر تشغّله أو تقفله لوحده.
+**One Run button:** cleans the open file right away. Nothing is saved for you, so save when you're happy with the result.
+**زرار تشغيل واحد:** بينضّف الملف المفتوح على طول، ومش بيحفظ حاجة لوحده، فاحفظ إنت لما النتيجة تعجبك.
 
-**Preview first:** shows the full plan (what will be deleted, converted and trimmed) without changing the file.
-**المعاينة:** بتوريك كل اللي هيحصل قبل ما يتغيّر أي حاجة في الملف.
+**Deep Clean by default, Safe clean when you need it:** turn on *Safe clean* in *Clean mode* and the design and its exports stay exactly the same. Every option can be turned on or off on its own.
+**تنضيف عميق افتراضيًا، وتنضيف آمن وقت ما تحتاجه:** شغّل *Safe clean* من قسم *Clean mode* والشكل والإكسبورت يفضلوا زي ما هم بالظبط. وكل أوبشن تقدر تشغّله أو تقفله لوحده.
 
 **Arabic and English** interface, and it tells you when a new version is out.
 واجهة **عربي وإنجليزي**، وبتقولك أول ما ينزل إصدار جديد.
@@ -86,6 +86,11 @@ Real test: a design file went from **1.87 GB to 51.5 MB**. That's **97% smaller*
    - **الطريقة التانية: ZXP/UXP Installer** (مجاني من aescripts، ماك وويندوز). استخدمه لو الطريقة الأولى ما اشتغلتش. حمّله من [aescripts.com/learn/post/zxp-installer](https://aescripts.com/learn/post/zxp-installer)، افتحه، و**اسحب** ملف `PSD-Suppressor.ccx` جوه نافذته على الماك، أو افتح الملف بيه على الويندوز.
 3. اقفل فوتوشوب وافتحه تاني، وبعدين **Plugins > PSD Suppressor**.
 4. للتفعيل: دوس على علامة **تجربة**، انسخ **رقم التفعيل**، ابعته على [واتساب](https://wa.me/message/3ZTKY2O7EC27B1)، والصق المفتاح اللي هيوصلك.
+
+### What's new · الجديد
+
+See the **[Changelog](CHANGELOG.md)** for what changed in each version.
+شوف **[سجل التغييرات](CHANGELOG.md)** عشان تعرف الجديد في كل إصدار.
 
 ### Updates · التحديثات
 
