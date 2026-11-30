@@ -7,7 +7,7 @@ A stable release: the cleanup works exactly as in v1.11.2. This version only fix
 ### Design fixes
 - **No more flickering in Arabic:** opening **Clean mode** (or any section) no longer makes the panel grow and shrink again and again.
 - **Option cards fit the panel:** long Arabic titles now wrap onto two lines, so the icon keeps its shape and the switch always stays inside the card.
-- **Cleaner mixed text:** English Photoshop names inside Arabic lines (Smart Objects, Text Layers...) are no longer split across two lines, and "@2x" reads correctly.
+- **Cleaner mixed text:** English Photoshop names inside Arabic lines (Smart Objects, Text Layers...) are no longer split across two lines, and `@2x` reads correctly.
 - **Aligned link buttons:** the Behance, Instagram, Facebook and WhatsApp icons now sit centered next to their names, in English and Arabic.
 
 ### No change to the cleanup
@@ -25,7 +25,7 @@ Download `PSD-Suppressor.ccx` below, double-click it and confirm the install.
 ### إصلاحات التصميم
 - **لا مزيد من الاهتزاز في الواجهة العربية:** فتح قسم «وضع التنظيف» (أو أي قسم آخر) لم يعد يجعل الواجهة تكبر وتصغر باستمرار.
 - **بطاقات الخيارات تناسب الواجهة:** أصبحت العناوين العربية الطويلة تنتقل إلى سطر ثانٍ، فتبقى الأيقونة بشكلها ويبقى المفتاح داخل البطاقة دائمًا.
-- **نص مختلط أوضح:** أسماء فوتوشوب الإنجليزية داخل الأسطر العربية (Smart Objects وText Layers...) لم تعد تنقسم على سطرين، وتظهر «@2x» بشكل صحيح.
+- **نص مختلط أوضح:** أسماء فوتوشوب الإنجليزية داخل الأسطر العربية (Smart Objects وText Layers...) لم تعد تنقسم على سطرين، وتظهر `@2x` بشكل صحيح.
 - **أزرار روابط متناسقة:** أصبحت أيقونات Behance وInstagram وFacebook وWhatsApp في منتصف الزر بجوار أسمائها، بالعربية والإنجليزية.
 
 ### لا تغيير في التنظيف
