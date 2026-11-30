@@ -1,5 +1,53 @@
 # Changelog
 
+## v1.11.2
+
+### Fixes
+- **Trimming now works in files with artboards.** Images that stick out past their artboard are trimmed to the artboard's edges. Before, the plugin could wrongly think the trim changed the design and skip it.
+- **Smarter design check in artboard files:** each artboard is checked inside its own edges.
+- **Layers with a mask are trimmed too:** the part outside the artboard (even past the file edge) is removed and the mask is kept exactly as it was.
+- **Hidden text is deleted too:** text that is hidden, or inside a hidden group, shows nothing, so it goes like any hidden layer. Visible text is never deleted.
+- **Locked layers:** hidden layers that were fully locked (or inside a locked group) were not deleted and could turn visible. They are now unlocked, deleted and checked.
+- **Locks stay as they were:** the plugin only unlocks the layers it changes and locks them back one by one. It never locks a whole group, so layers that were not locked stay unlocked.
+- **Cleaner History:** the covered-layer check is one History step, so you can always go back to before the cleanup.
+
+- **Real Photoshop names in Arabic:** the Arabic interface now uses Smart Object, Mask, Layer, Artboard, Canvas, Group, History and Cache as Photoshop calls them.
+
+### Design
+- **New, cleaner logo:** both shapes now have the same thickness and corners, with no gap at the top.
+- **Easier to read:** the text in the panel is a little bigger, in English and Arabic, especially the section titles.
+- **Arabic text displays correctly:** Arabic lines that include Photoshop names (Layers, Smart Objects, Canvas...) used to show in the wrong order inside Photoshop. They now read right to left as they should, and "الـ" stays attached to the word after it.
+- **New header:** the logo, name and "By @iahmedmansour" are now one sharp image in English and Arabic.
+- **Your subscription in one click:** press the **Trial** or **Licensed** badge to activate, or to see your subscription details and Activation ID.
+
+### Update
+Download `PSD-Suppressor.ccx` below, double-click it and confirm the install. Your activation stays.
+
+---
+
+## الجديد في الإصدار 1.11.2
+
+### إصلاحات
+- **القص يعمل الآن في الملفات التي تحتوي على لوحات عمل.** تُقص الصور الخارجة عن لوحة العمل على حدودها. في السابق كانت الأداة قد تظن خطأً أن القص يغيّر التصميم فتتخطاه.
+- **فحص أدق للتصميم في ملفات لوحات العمل:** تُفحص كل لوحة عمل داخل حدودها.
+- **تُقص الطبقات ذات الأقنعة أيضًا:** يُحذف الجزء الخارج عن لوحة العمل (حتى ما يتجاوز حدود الملف) ويبقى القناع كما هو تمامًا.
+- **تُحذف النصوص المخفية أيضًا:** النص المخفي أو الموجود داخل مجموعة مخفية لا يظهر، فيُحذف كأي طبقة مخفية. ولا تُحذف النصوص الظاهرة أبدًا.
+- **الطبقات المقفلة:** كانت الطبقات المخفية المقفلة بالكامل (أو داخل مجموعة مقفلة) لا تُحذف وقد تظهر، والآن يُفك قفلها وتُحذف ويُتحقق من حذفها.
+- **يبقى القفل كما كان:** تفك الأداة قفل الطبقات التي تغيّرها فقط وتعيده لكل طبقة على حدة، ولا تقفل مجموعة كاملة أبدًا.
+- **سجل أنظف:** فحص الطبقات المحجوبة خطوة واحدة في History، فيمكنك دائمًا الرجوع إلى ما قبل التنظيف.
+
+- **أسماء فوتوشوب الحقيقية في الواجهة العربية:** أصبحت الواجهة تستخدم Smart Object وMask وLayer وArtboard وCanvas وGroup وHistory وCache كما يسميها فوتوشوب.
+
+### التصميم
+- **شعار جديد أنظف:** أصبح للشكلين نفس السُمك والزوايا، دون أي فراغ في الأعلى.
+- **قراءة أسهل:** كُبّر خط الواجهة قليلًا بالعربية والإنجليزية، وخاصة عناوين الأقسام.
+- **العربية تظهر بشكل صحيح:** كانت الأسطر العربية التي تحتوي على أسماء فوتوشوب (Layers وSmart Objects وCanvas...) تظهر بترتيب خاطئ داخل فوتوشوب، وأصبحت الآن تُقرأ من اليمين إلى اليسار كما ينبغي، مع بقاء «الـ» ملاصقة للكلمة التي بعدها.
+- **ترويسة جديدة:** الشعار والاسم و«By @iahmedmansour» أصبحت صورة واحدة واضحة بالعربية والإنجليزية.
+- **اشتراكك بضغطة:** اضغط على علامة **تجربة** أو **مُفعّل** للتفعيل، أو لعرض تفاصيل اشتراكك ورقم التفعيل.
+
+### التحديث
+حمّل `PSD-Suppressor.ccx` من الأسفل، ثم انقر عليه مرتين ووافق على التثبيت. يبقى تفعيلك كما هو.
+
 ## v1.11.1
 
 ### New
