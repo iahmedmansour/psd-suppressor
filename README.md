@@ -30,12 +30,12 @@ Real test: a design file went from **1.87 GB to 51.5 MB**. That's **97% smaller*
 | | English | العربية |
 |---|---|---|
 | **Artboards** | Deletes hidden artboards and empty artboards. | **الأرت بوردات:** مسح المخفية والفاضية. |
-| **Layers** | Deletes hidden layers and empty pixel layers. Text layers are never deleted. | **اللايرز:** مسح المخفية والفاضية. التيكست مبيتمسحش أبدًا. |
+| **Layers** | Deletes hidden layers (hidden text too) and empty pixel layers. Visible text is never deleted. | **اللايرز:** مسح المخفية (حتى التيكست المخفي) والفاضية. التيكست الظاهر مبيتمسحش أبدًا. |
 | **Empty groups** | Deletes empty groups, including groups left empty by the cleanup. | **الجروبات الفاضية:** حتى اللي بتفضى بعد التنضيف. |
 | **Covered layers** | Deletes layers that are fully hidden behind others, checked by comparing pixels. | **اللايرز المغطّاة:** بيقارن البكسلات قبل ما يمسح. |
 | **Trim outside** | Erases the parts of big images that stick out past the canvas or artboard. | **قص اللي برا:** الصور الطالعة برا الكانفس أو الأرت بورد. |
 | **Smart Objects** | Converts Smart Objects to normal layers. Skips the ones with text inside, vectors (ai, pdf, svg) and linked files if you want. | **الـ Smart Objects:** بيحوّلها للايرز عادية، ويسيب اللي فيها تيكست والفيكتور والمرتبطة لو حبيت. |
-| **Locks and masks** | Removes locks so nothing blocks the cleanup, and applies pixel-layer masks. | **القفل والماسكات:** فك القفل وتطبيق الماسك. |
+| **Locks and masks** | Unlocks only the layers it cleans, then locks them back exactly as they were. Masks are always kept. | **القفل والماسكات:** بيفك القفل عن اللايرز اللي بينضّفها بس وبيرجّعه زي ما كان، والماسكات مبتتشالش أبدًا. |
 | **Clipping masks** | Clipped layers and the layer they clip to are always protected. | **الكليبينج ماسك:** اللايرز المقصوصة واللاير اللي مقصوصة فيه محمية دايمًا. |
 
 **Run or Run & Save:** *Run* cleans the open file right away. *Run & Save* cleans it, then saves a copy named `_optimized.psd`. Your file never changes look: if a step would change the design, the plugin undoes it.
